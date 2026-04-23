@@ -1,0 +1,40 @@
+# 🔐 Environment files
+.env
+.env.*
+*.local
+
+# 📦 Node
+node_modules/
+
+# 🏗 Build files
+dist/
+build/
+
+# 🧾 Logs
+logs
+*.log
+
+# 🐍 Python (ML service)
+__pycache__/
+*.pyc
+venv/
+
+# 💻 OS
+.DS_Store
+Thumbs.db
+
+# 🛠 IDE
+.vscode/
+.idea/
+
+# 🧠 ML datasets (ONLY dataset, not all images globally)
+ml-service/data/
+ml-service/dataset/
+ml-service/images/
+
+# 🧠 ML models (large files)
+*.h5
+*.pt
+*.pth
+
+ml-service/*.zip
