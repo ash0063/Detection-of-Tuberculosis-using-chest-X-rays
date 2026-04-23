@@ -50,4 +50,4 @@ This application is for educational and demonstrative purposes only. It is an **
 | `GROK_API_KEY` | xAI API Key |
 
 ---
-Built with ❤️ by Antigravity.
+Built by Ashar👍
