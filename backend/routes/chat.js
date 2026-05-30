@@ -37,7 +37,7 @@ router.post('/', auth, async (req, res) => {
   }
 
   try {
-    // 🔥 GROQ API CALL (replaces Ollama completely)
+    // GROQ API CALL 
     const response = await axios.post(
       "https://api.groq.com/openai/v1/chat/completions",
       {
